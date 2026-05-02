@@ -1,0 +1,17 @@
+package com.server.enums;
+public enum Operation {
+    CREATE_MORTGAGE,
+    READ_MORTGAGE_DATA,
+    UPDATE_MORTGAGE,
+    DELETE_MORTGAGE,
+    CREATE_USER,
+    READ_USER,
+    UPDATE_USER,
+    DELETE_USER,
+    GET_ALL_MORTGAGES,
+    GET_ALL_USERS,
+    GET_ALL_ROLES,
+    LOGIN,
+    REGISTER,
+    DISCONNECT 
+}
